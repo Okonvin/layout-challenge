@@ -1,0 +1,26 @@
+
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.left-top-left{
+    background-color: #743FC9;
+}
+.left-top-rigt{
+    background-color: #49556C;
+}
+
+.left-bottom-right{
+    background-color: #141A28;
+}
+h1,p{
+    color: #fff;
+}
+
+
+.right h1, .right p, .left-bottom-left h1, 
+.left-bottom-left p{color: #000;
+}
